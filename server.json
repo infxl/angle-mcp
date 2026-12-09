@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.infxl/angle",
+  "title": "The Infxl Angle",
+  "description": "Competitive-intelligence briefs on any company's rivals and market. OAuth sign-in or API key.",
+  "version": "1.1.1",
+  "websiteUrl": "https://angle.app.infxl.com/agents",
+  "icons": [
+    {
+      "src": "https://angle.app.infxl.com/android-chrome-192x192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://angle.app.infxl.com/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://angle.app.infxl.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.angle.app.infxl.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Optional: your API key for The Infxl Angle (starts with infxl_live_). Clients with OAuth sign-in need no key: they open the sign-in page, and a new account gets 1 free brief credit, once per email address.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

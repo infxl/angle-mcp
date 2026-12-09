@@ -1,0 +1,17 @@
+# This repository holds only public listing files. Keep secrets and local files out of it.
+
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tools
+node_modules/
