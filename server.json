@@ -3,8 +3,12 @@
   "name": "com.infxl/angle",
   "title": "The Infxl Angle",
   "description": "Competitive-intelligence briefs on any company's rivals and market. OAuth sign-in or API key.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "websiteUrl": "https://angle.app.infxl.com/agents",
+  "repository": {
+    "url": "https://github.com/infxl/angle-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://angle.app.infxl.com/android-chrome-192x192.png",
